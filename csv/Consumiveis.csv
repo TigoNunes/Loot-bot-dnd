@@ -1,0 +1,34 @@
+Nome,Efeito,Comum,Incomum,Raro,Lendário
+Poção de Cura,Cura vida,2d4+2 (Poção de Cura Pequena),4d4+4 (Poção de Cura Maior),8d4+8 (Poção de Cura Superior),10d4+20 (Poção de Cura Suprema)
+Poção de Fala universal,Permite falar todas as linguas existentes,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de Voo,Permite voar por 2 minutos (10 turnos),12m,15m,20m,30m
+Poção de resistência à fogo,Concede imunidade à dano Ígneo,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Ácido,Concede imunidade à dano Ácido,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Elétrico,Concede imunidade à dano Elétrico,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Gélido,Concede imunidade à dano Gélido,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Necrótico,Concede imunidade à dano Necrótico,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Psíquico,Concede imunidade à dano Psíquico,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Radiante,Concede imunidade à dano Radiante,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Trovejante,Concede imunidade à dano Trovejante,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de resistência à Veneno,Concede imunidade à dano Venenoso,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de Invisibilidade,Torna o usuário invisível (Recebe vantagem em testes de furtividade e em ataques. Inimigos tem disvantagem para atacar),12 segundos (1 turno),36 segundos (3 turnos),2 minuto (10 turnos),5 minutos (25 turnos)
+Poção de Aceleração ,Recebe uma ação extra (Somente combate),1 turno,2 turnos,3 turnos,4 turnos
+Poção de Robustez ,Aumenta sua Classe de Armadura em 2 (CA + 2),1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção de Força ,"Até descanso longo, recebe bônus em testes que utilizem força ",+2,+4,+6,+8
+Poção de Destreza,"Até descanso longo, recebe bônus em testes que utilizem destreza",+2,+4,+6,+8
+Poção de Constituição ,"Até descanso longo, recebe bônus em testes que utilizem constituição ",+2,+4,+6,+8
+Poção de Inteligência ,"Até descanso longo, recebe bônus em testes que utilizem inteligência ",+2,+4,+6,+8
+Poção de Sabedoria,"Até descanso longo, recebe bônus em testes que utilizem sabedoria",+2,+4,+6,+8
+Poção de Carisma,"Até descanso longo, recebe bônus em testes que utilizem carisma",+2,+4,+6,+8
+Poção Lagrima de medusa,Concede imunidade a condição petrificado,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção Ligeirinho,Aumenta sua velocidade de movimento em 4m,1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Poção patas de aranha,"Permite que ande em qualquer superfície como se estivesse no chão, também retira penalidade de terrenos difíceis ",1 minuto (5 turnos),6 minuto (30 turnos),Até descanso rápido,Até descanso longo
+Elixir de dano ígneo,Adiciona 1d6 de dano de Fogo a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Ácido,Adiciona 1d6 de dano Ácido a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Elétrico,Adiciona 1d6 de dano Elétrico a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Gélido,Adiciona 1d6 de dano Gélido a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano  Necrótico,Adiciona 1d6 de dano Necrótico a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Psíquico,Adiciona 1d6 de dano Psíquico a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Radiante,Adiciona 1d6 de dano Radiante a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Trovejante,Adiciona 1d6 de dano Trovejante a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)
+Elixir de dano Veneno,Adiciona 1d6 de dano de Veneno a sua arma,36 segundos (3 turnos),1 minuto (5 turnos),"1,24 minutos(7 turnos)",2 minutos (10 turnos)

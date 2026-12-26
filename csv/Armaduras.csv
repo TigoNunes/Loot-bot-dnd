@@ -1,0 +1,13 @@
+Nome,Tipo,Classe de Armadura (CA),Força necessária,Furtividade,Peso (kg)
+Acolchoada,Armadura Leve,11+ modificador de Des,-,Desvantagem,"4,00"
+Couro,Armadura Leve,11+ modificador de Des,-,-,"5,00"
+Couro Batido,Armadura Leve,12+ modificador de Des,-,-,"6,50"
+Gibão de Peles,Armadura Média,12 modificador de Des (máx. +2),-,-,"6,00"
+Camisão de Malha,Armadura Média,13 modificador de Des (máx. +2),-,-,"10,00"
+Brunea,Armadura Média,14 modificador de Des (máx. +2),-,Desvantagem,"22,50"
+Peitoral,Armadura Média,14 modificador de Des (máx. +2),-,-,"10,00"
+Meia-Armadura,Armadura Média,15 modificador de Des (máx. +2),-,Desvantagem,"20,00"
+Cota de Anéis,Armadura Pesada,14,13,Desvantagem,"20,00"
+Cota de Malha,Armadura Pesada,16,13,Desvantagem,"27,50"
+Cota de Talas,Armadura Pesada,17,15,Desvantagem,"30,00"
+Placas,Armadura Pesada,18,15,Desvantagem,"32,50"
